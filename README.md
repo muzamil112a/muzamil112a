@@ -22,7 +22,7 @@ I'm a full-stack developer who likes shipping things people actually use. My mai
 
 - 🚀 **Building:** Orbitool, from idea to production, solo
 - 📱 **Shipped:** [Tazlo](https://github.com/muzamil112a/tazlo-app), an Android app for focus, app blocking, namaz and sleep (Kotlin · Jetpack Compose)
-- 🎙️ **Led:** [VocaTwin](https://github.com/TahaUser5/voca-twin), an AI voice-cloning & talking-avatar app (Founder & UI Lead, final year project)
+- 🎙️ **Led:** [VocaTwin](https://github.com/muzamil112a/voca-twin), an AI voice-cloning & talking-avatar app (Founder & UI Lead, final year project)
 - 🌍 **Focus:** fast, private web tools and multilingual (RTL) UX
 - 🌱 **Learning now:** NestJS backends: JWT auth with persistent login (access + refresh tokens), tested in Postman
 - 💼 **Open to:** full-stack / frontend roles, Lahore or remote
@@ -104,7 +104,7 @@ I'm a full-stack developer who likes shipping things people actually use. My mai
 - 🧠 **Inside:** zero-shot voice cloning (Coqui TTS · YourTTS), on-device face detection (Google ML Kit), DeepSeek R1 chatbot, Firebase auth & storage
 - 🛠️ **Stack:** Flutter · Dart · Flask · Python · Firebase
 
-👉 **[View the project](https://github.com/TahaUser5/voca-twin)** (built with [Taha Tanvir](https://github.com/TahaUser5))
+👉 **[My fork](https://github.com/muzamil112a/voca-twin)** · **[Original repo](https://github.com/TahaUser5/voca-twin)** (built with [Taha Tanvir](https://github.com/TahaUser5), I'm a co-author)
 
 ---
 
